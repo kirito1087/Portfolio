@@ -63,7 +63,7 @@ export default function ResumePage() {
                 "handtracker": "A real-time, gesture-based neon drawing and 3D interaction platform running entirely in the browser using pure JavaScript hand tracking and Spline.",
                 "fer": "Real-time facial emotion detection entirely in the browser using face-api.js. Built with a zero-backend architecture for immediate web accessibility.",
                 "signlang": "Engineered a custom machine learning model integrating MediaPipe for live hand landmarking and ASL to text translation.",
-                "videochat": "Developed a real-time, low-latency video conferencing dynamic application powered by WebRTC and Socket.io.",
+                "videochat": "Built a peer-to-peer video calling app with WebRTC and PeerJS, with screen sharing and no media server.",
                 "culturalclub": "Built a comprehensive full-stack platform for the Vedam Cultural Club, substantially upgrading their digital footprint and event engagement."
               };
               return (
