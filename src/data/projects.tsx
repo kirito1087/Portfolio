@@ -316,14 +316,14 @@ const projects: Project[] = [
     live: "https://github.com/kirito1087/videochat-pro",
     github: "https://github.com/kirito1087/videochat-pro",
     skills: {
-      frontend: [PROJECT_SKILLS.react, PROJECT_SKILLS.tailwind, PROJECT_SKILLS.sockerio],
+      frontend: [PROJECT_SKILLS.react, PROJECT_SKILLS.tailwind],
       backend: [PROJECT_SKILLS.node, PROJECT_SKILLS.express],
     },
     get content() {
       return (
         <div>
           <TypographyP className="font-mono">
-            Developed a real-time, low-latency video conferencing dynamic application powered by WebRTC and Socket.io.
+            Built a peer-to-peer video calling app with WebRTC and PeerJS, with screen sharing and no media server.
           </TypographyP>
           <ProjectsLinks live={this.live} repo={this.github} />
           <SlideShow images={[`${BASE_PATH}/nikunj/project-videochat.png`]} />
