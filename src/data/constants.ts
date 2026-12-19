@@ -353,8 +353,8 @@ export const EXPERIENCE: Experience[] = [
     company: "Self-directed",
     description: [
       "Built a browser-based Facial Emotion Recognition tool eliminating Python dependency issues.",
-      "Trained custom TensorFlow models and integrated MediaPipe hand-landmark detection to translate sign language in real time, delivering live text captions for deaf users.",
-      "Engineered a WebRTC video-conferencing system with Node.js signaling and Firebase Firestore for session management, providing low-latency peer-to-peer streams.",
+      "Trained a scikit-learn SVM classifier on MediaPipe hand landmarks to recognise ASL alphabet signs in real time, delivering live text captions for deaf users.",
+      "Built a WebRTC video-conferencing app with PeerJS handling signalling, giving low-latency peer-to-peer streams with no media server.",
       "Prioritized zero-install, instantly accessible web applications by deploying front-end code on GitHub Pages and using CSS3 for responsive design, ensuring users can start without downloads."
     ],
     skills: [
@@ -367,7 +367,6 @@ export const EXPERIENCE: Experience[] = [
       SkillNames.TENSORFLOW,
       SkillNames.MEDIAPIPE,
       SkillNames.WEBRTC,
-      SkillNames.FIREBASE,
       SkillNames.PYTHON,
     ],
   },
@@ -414,4 +413,3 @@ export const themeDisclaimers = {
     "Dark mode on! Finally, someone who understands true sophistication.",
   ],
 };
-
