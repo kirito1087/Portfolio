@@ -31,7 +31,7 @@ const config = {
   githubRepo: "portfolio",
 
   get ogImg() {
-    return this.site + "/assets/seo/og-image.png";
+    return `${this.site.replace(/\/+$/, "")}/assets/seo/og-image-2026-12.png`;
   },
   social: {
     twitter: "https://x.com/nikku_1087",
