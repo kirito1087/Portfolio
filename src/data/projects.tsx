@@ -11,7 +11,6 @@ import {
   SiChakraui,
   SiDocker,
   SiExpress,
-  SiFirebase,
   SiJavascript,
   SiMongodb,
   SiPostgresql,
@@ -86,6 +85,12 @@ const PROJECT_SKILLS = {
     fg: "white",
     icon: <RiNodejsFill />,
   },
+  langgraph: {
+    title: "LangGraph",
+    bg: "black",
+    fg: "white",
+    icon: "",
+  },
   python: {
     title: "Python",
     bg: "black",
@@ -155,12 +160,6 @@ const PROJECT_SKILLS = {
         <strong>Y</strong>js
       </span>
     ),
-  },
-  firebase: {
-    title: "Firebase",
-    bg: "black",
-    fg: "white",
-    icon: <SiFirebase />,
   },
   sockerio: {
     title: "Socket.io",
@@ -235,6 +234,30 @@ export type Project = {
   live: string;
 };
 const projects: Project[] = [
+  {
+    id: "northwind",
+    category: "AI Agents",
+    title: "Northwind Helpdesk Agent",
+    src: "/assets/projects-screenshots/nikunj/project-helpdesk.png",
+    screenshots: ["project-helpdesk.png"],
+    live: "https://github.com/kirito1087/northwind-helpdesk-agent",
+    github: "https://github.com/kirito1087/northwind-helpdesk-agent",
+    skills: {
+      frontend: [PROJECT_SKILLS.langgraph, PROJECT_SKILLS.python],
+      backend: [PROJECT_SKILLS.postgres],
+    },
+    get content() {
+      return (
+        <div>
+          <TypographyP className="font-mono">
+            An HR and IT helpdesk agent built with LangGraph. It answers from the company policy documents with RAG, looks up employee records and raises tickets through an MCP server on Postgres, and blocks prompt injection before the model sees it. Voice in and out in the browser. 72 tests pass, 10/10 on the graded question set.
+          </TypographyP>
+          <ProjectsLinks live={this.live} repo={this.github} />
+          <SlideShow images={[`${BASE_PATH}/nikunj/project-helpdesk.png`]} />
+        </div>
+      );
+    },
+  },
   {
     id: "handtracker",
     category: "Computer Vision & 3D",
