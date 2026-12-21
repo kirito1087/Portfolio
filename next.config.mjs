@@ -3,6 +3,11 @@ const nextConfig = {
   reactStrictMode: true,
   eslint: {
     ignoreDuringBuilds: true
+  },
+  async redirects() {
+    return [
+      { source: "/projects", destination: "/#projects", permanent: false },
+    ];
   }
 };
 
