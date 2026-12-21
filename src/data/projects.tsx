@@ -89,7 +89,7 @@ const PROJECT_SKILLS = {
     title: "LangGraph",
     bg: "black",
     fg: "white",
-    icon: "",
+    icon: <span className="text-sm font-bold">LG</span>,
   },
   python: {
     title: "Python",
@@ -243,8 +243,8 @@ const projects: Project[] = [
     live: "https://github.com/kirito1087/northwind-helpdesk-agent",
     github: "https://github.com/kirito1087/northwind-helpdesk-agent",
     skills: {
-      frontend: [PROJECT_SKILLS.langgraph, PROJECT_SKILLS.python],
-      backend: [PROJECT_SKILLS.postgres],
+      frontend: [PROJECT_SKILLS.js],
+      backend: [PROJECT_SKILLS.langgraph, PROJECT_SKILLS.python, PROJECT_SKILLS.postgres],
     },
     get content() {
       return (
