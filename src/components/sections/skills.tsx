@@ -2,7 +2,7 @@ import SectionWrapper from "../ui/section-wrapper";
 import { SectionHeader } from "./section-header";
 import {
   SiHtml5, SiCss3, SiJavascript, SiReact, SiAngular, SiTailwindcss, 
-  SiFirebase, SiPython, SiDjango, SiMysql, SiMongodb, 
+  SiPostgresql, SiPython, SiDjango, SiMysql, SiMongodb, 
   SiGithub, SiNetlify
 } from "react-icons/si";
 import { FaMobileAlt, FaPenNib, FaServer, FaInfinity, FaCode, FaDesktop, FaDatabase, FaTools, FaLaptopCode, FaRobot, FaNodeJs, FaJava } from "react-icons/fa";
@@ -28,8 +28,9 @@ const skillCategories = [
     skills: [
       { name: "Node.js", icon: <FaNodeJs color="#339933" size={16} /> },
       { name: "Python", icon: <SiPython color="#3776AB" size={16} /> },
+      { name: "LangGraph", icon: <FaRobot color="#1C3C3C" size={16} /> },
       { name: "Java", icon: <FaJava color="#5382a1" size={16} /> },
-      { name: "Firebase / Firestore", icon: <SiFirebase color="#FFCA28" size={16} /> },
+      { name: "PostgreSQL", icon: <SiPostgresql color="#4169E1" size={16} /> },
       { name: "Django", icon: <SiDjango color="#092E20" size={16} /> },
       { name: "REST APIs", icon: <FaServer size={16} /> },
       { name: "MySQL", icon: <SiMysql color="#4479A1" size={16} /> },
