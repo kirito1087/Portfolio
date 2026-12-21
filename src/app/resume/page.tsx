@@ -60,6 +60,7 @@ export default function ResumePage() {
           <div className="flex flex-col gap-6">
             {projects.slice(0, 5).map((project, i) => {
               const summaries: Record<string, string> = {
+                "northwind": "HR/IT helpdesk agent built with LangGraph: RAG over policy documents, an MCP server to Postgres, prompt-injection guardrails and browser voice. 72 tests pass, 10/10 on the graded question set.",
                 "handtracker": "A real-time, gesture-based neon drawing and 3D interaction platform running entirely in the browser using pure JavaScript hand tracking and Spline.",
                 "fer": "Real-time facial emotion detection entirely in the browser using face-api.js. Built with a zero-backend architecture for immediate web accessibility.",
                 "signlang": "Engineered a custom machine learning model integrating MediaPipe for live hand landmarking and ASL to text translation.",
@@ -93,7 +94,7 @@ export default function ResumePage() {
             </div>
             <div>
               <h3 className="font-bold text-slate-800 mb-2">Backend & Database</h3>
-              <p className="text-slate-700 leading-tight">Python, Java, Node.js, Firebase/Firestore, Django, REST APIs, MySQL, MongoDB</p>
+              <p className="text-slate-700 leading-tight">Python, Java, Node.js, PostgreSQL, Django, REST APIs, MySQL, MongoDB, LangGraph</p>
             </div>
             <div>
               <h3 className="font-bold text-slate-800 mb-2">Tools & DevOps</h3>
