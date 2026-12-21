@@ -1,15 +1,16 @@
 const config = {
   title: "Nikunj Sachdeva | Full-Stack AI Developer",
   description: {
-    long: "Explore the portfolio of Nikunj Sachdeva, a CS & AI student specializing in intelligent systems, full-stack development, and interactive web experiences. Discover my projects ranging from real-time Facial Emotion Recognition to robust WebRTC communication suites. Let's build something amazing together!",
+    long: "Explore the portfolio of Nikunj Sachdeva, a CS & AI student building AI agents and full-stack web apps. Projects range from a browser-based Facial Emotion Recognition tool to an HR/IT helpdesk agent built on LangGraph. Let's build something together!",
     short:
-      "Discover the portfolio of Nikunj Sachdeva, a CS & AI developer building robust real-world systems.",
+      "CS & AI student building AI agents and full-stack web apps.",
   },
   keywords: [
     "Nikunj",
     "portfolio",
     "full-stack developer",
     "AI student",
+    "AI agent engineer",
     "machine learning",
     "computer vision",
     "interactive websites",
@@ -17,7 +18,9 @@ const config = {
     "React",
     "Next.js",
     "Python",
-    "TensorFlow",
+    "LangGraph",
+    "AI agents",
+    "RAG",
   ],
   author: "Nikunj Sachdeva",
   email: "nikunj.sachdeva10@gmail.com",
