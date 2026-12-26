@@ -250,7 +250,7 @@ const projects: Project[] = [
       return (
         <div>
           <TypographyP className="font-mono">
-            An HR and IT helpdesk agent built with LangGraph. It answers from the company policy documents with RAG, looks up employee records and raises tickets through an MCP server on Postgres, and blocks prompt injection before the model sees it. Voice in and out in the browser. 72 tests pass, 10/10 on the graded question set.
+            An HR and IT helpdesk agent built with LangGraph. It answers from the company policy documents with RAG, looks up employee records and raises tickets through an MCP server on Postgres, and blocks prompt injection before the model sees it. Voice in and out in the browser. 126 tests pass, 10/10 on the graded question set.
           </TypographyP>
           <ProjectsLinks live={this.live} repo={this.github} />
           <SlideShow images={[`${BASE_PATH}/nikunj/project-helpdesk.png`]} />
