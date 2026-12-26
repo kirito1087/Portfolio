@@ -352,7 +352,7 @@ export const EXPERIENCE: Experience[] = [
     title: "Developer",
     company: "Self-directed",
     description: [
-      "Built an HR/IT helpdesk agent with LangGraph: retrieval over company policy documents, an MCP server to Postgres, prompt-injection guardrails, and voice in and out in the browser. 72 tests pass and 10/10 on the graded question set.",
+      "Built an HR/IT helpdesk agent with LangGraph: retrieval over company policy documents, an MCP server to Postgres, prompt-injection guardrails, and voice in and out in the browser. 126 tests pass and 10/10 on the graded question set.",
       "Built a browser-based Facial Emotion Recognition tool eliminating Python dependency issues.",
       "Trained a scikit-learn SVM classifier on MediaPipe hand landmarks to recognise ASL alphabet signs in real time, delivering live text captions for deaf users.",
       "Built a WebRTC video-conferencing app with PeerJS handling signalling, giving low-latency peer-to-peer streams with no media server.",
