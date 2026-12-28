@@ -87,7 +87,7 @@ export default function ResumePage() {
           <div className="grid grid-cols-1 md:grid-cols-3 gap-6 print:grid-cols-3">
             <div>
               <h3 className="font-bold text-slate-800 mb-2">Languages</h3>
-              <p className="text-slate-700 leading-tight">Python, JavaScript, TypeScript, SQL, HTML, CSS</p>
+              <p className="text-slate-700 leading-tight">Java, Python, JavaScript, TypeScript, SQL, HTML, CSS</p>
             </div>
             <div>
               <h3 className="font-bold text-slate-800 mb-2">AI & Backend</h3>
