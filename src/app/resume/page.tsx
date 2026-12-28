@@ -29,9 +29,7 @@ export default function ResumePage() {
         <section className="mb-8 block">
           <h2 className="text-2xl font-bold text-slate-800 uppercase tracking-widest border-b border-slate-300 pb-2 mb-4">Summary</h2>
           <p className="text-slate-700 leading-relaxed font-medium">
-            Computer Science and AI student focused on building real-world AI and software systems. 
-            Specializing in problem-solving, data structures, and developing scalable applications. 
-            Targeting high-impact tech roles with a long-term goal of building intelligent systems that solve real-world problems.
+            Second-year Computer Science and AI student in Pune. I build AI agents in Python and browser apps in JavaScript, and I care about the parts that are easy to get wrong: an answer that cites its source, a guard that blocks a bad instruction, a page that runs without an install. Looking for a paid part-time or remote internship.
           </p>
         </section>
 
@@ -60,12 +58,11 @@ export default function ResumePage() {
           <div className="flex flex-col gap-6">
             {projects.slice(0, 5).map((project, i) => {
               const summaries: Record<string, string> = {
-                "northwind": "HR/IT helpdesk agent built with LangGraph: RAG over policy documents, an MCP server to Postgres, prompt-injection guardrails and browser voice. 130+ tests pass, 10/10 on the graded question set.",
-                "handtracker": "A real-time, gesture-based neon drawing and 3D interaction platform running entirely in the browser using pure JavaScript hand tracking and Spline.",
-                "fer": "Real-time facial emotion detection entirely in the browser using face-api.js. Built with a zero-backend architecture for immediate web accessibility.",
-                "signlang": "Engineered a custom machine learning model integrating MediaPipe for live hand landmarking and ASL to text translation.",
-                "videochat": "Built a peer-to-peer video calling app with WebRTC and PeerJS, with screen sharing and no media server.",
-                "culturalclub": "Built a comprehensive full-stack platform for the Vedam Cultural Club, substantially upgrading their digital footprint and event engagement."
+                "northwind": "HR and IT helpdesk agent: answers from seven policy documents with a citation on every claim, looks up records and raises tickets through an MCP server on Postgres, and blocks prompt injection before the model sees it. Python, LangGraph, FastAPI. 130+ tests, 10/10 on the graded question set.",
+                "signlang": "Webcam ASL alphabet recognition: MediaPipe turns each frame into 63 hand landmarks, a scikit-learn SVM classifies them, and three scripts cover dataset prep, training and live detection. Python, OpenCV.",
+                "handtracker": "Draw, move, rotate and scale neon strokes with hand gestures, then walk two Three.js scenes, all in the browser. JavaScript, MediaPipe Hands, Three.js.",
+                "fer": "Seven emotions from a live webcam, classified in the browser with face-api.js. No server, no upload, no install. JavaScript.",
+                "videochat": "One-to-one video calls over WebRTC with a room code, plus screen sharing, mute and camera controls. PeerJS handles signalling, so there is no media server. JavaScript."
               };
               return (
               <div key={i} className="flex flex-col break-inside-avoid">
@@ -89,16 +86,16 @@ export default function ResumePage() {
           <h2 className="text-2xl font-bold text-slate-800 uppercase tracking-widest border-b border-slate-300 pb-2 mb-4">Technical Skills</h2>
           <div className="grid grid-cols-1 md:grid-cols-3 gap-6 print:grid-cols-3">
             <div>
-              <h3 className="font-bold text-slate-800 mb-2">Frontend</h3>
-              <p className="text-slate-700 leading-tight">HTML5, CSS3, JavaScript (ES6+), React.js, Angular, Tailwind CSS, Responsive Design, UI/UX</p>
+              <h3 className="font-bold text-slate-800 mb-2">Languages</h3>
+              <p className="text-slate-700 leading-tight">Python, JavaScript, TypeScript, SQL, HTML, CSS</p>
             </div>
             <div>
-              <h3 className="font-bold text-slate-800 mb-2">Backend & Database</h3>
-              <p className="text-slate-700 leading-tight">Python, Java, Node.js, PostgreSQL, Django, REST APIs, MySQL, MongoDB, LangGraph</p>
+              <h3 className="font-bold text-slate-800 mb-2">AI & Backend</h3>
+              <p className="text-slate-700 leading-tight">LangGraph, MCP, FastAPI, pytest, scikit-learn, MediaPipe, OpenCV, NumPy, Node.js, Express, PostgreSQL, MongoDB</p>
             </div>
             <div>
-              <h3 className="font-bold text-slate-800 mb-2">Tools & DevOps</h3>
-              <p className="text-slate-700 leading-tight">Git, GitHub, Netlify, CI/CD, VS Code, Gemini API, Piston API</p>
+              <h3 className="font-bold text-slate-800 mb-2">Tools</h3>
+              <p className="text-slate-700 leading-tight">Git, GitHub Actions, Netlify, VS Code, Gemini API</p>
             </div>
           </div>
         </section>
