@@ -197,8 +197,8 @@ const PROJECT_SKILLS = {
     fg: "white",
     icon: <SiSanity />,
   },
-  spline: {
-    title: "Spline",
+  three: {
+    title: "Three.js",
     bg: "black",
     fg: "white",
     icon: <SiThreedotjs />,
@@ -250,10 +250,34 @@ const projects: Project[] = [
       return (
         <div>
           <TypographyP className="font-mono">
-            An HR and IT helpdesk agent built with LangGraph. It answers from the company policy documents with RAG, looks up employee records and raises tickets through an MCP server on Postgres, and blocks prompt injection before the model sees it. Voice in and out in the browser. 130+ tests pass, 10/10 on the graded question set.
+            An HR and IT helpdesk agent: answers from seven policy documents with a citation on every claim, looks up your own records and raises tickets through an MCP server on Postgres, and blocks prompt injection before the model sees it. 130+ tests, 10/10 on the graded question set. Python, LangGraph, FastAPI.
           </TypographyP>
           <ProjectsLinks live={this.live} repo={this.github} />
           <SlideShow images={[`${BASE_PATH}/nikunj/project-helpdesk.png`]} />
+        </div>
+      );
+    },
+  },
+  {
+    id: "signlang",
+    category: "Computer Vision",
+    title: "Sign Language Translator",
+    src: "/assets/projects-screenshots/nikunj/project-signlang.png",
+    screenshots: ["project-signlang.png"],
+    live: "https://github.com/kirito1087/sign_language_translator",
+    github: "https://github.com/kirito1087/sign_language_translator",
+    skills: {
+      frontend: [],
+      backend: [PROJECT_SKILLS.python],
+    },
+    get content() {
+      return (
+        <div>
+          <TypographyP className="font-mono">
+            Webcam ASL alphabet recognition: MediaPipe turns each frame into 63 hand landmarks, a scikit-learn SVM classifies them, and three scripts cover dataset prep, training and live detection. Python, OpenCV.
+          </TypographyP>
+          <ProjectsLinks live={this.live} repo={this.github} />
+          <SlideShow images={[`${BASE_PATH}/nikunj/project-signlang.png`]} />
         </div>
       );
     },
@@ -267,14 +291,14 @@ const projects: Project[] = [
     live: "https://handtracker1087.netlify.app/",
     github: "https://github.com/kirito1087/hand-tracker",
     skills: {
-      frontend: [PROJECT_SKILLS.js, PROJECT_SKILLS.tailwind, PROJECT_SKILLS.spline],
+      frontend: [PROJECT_SKILLS.js, PROJECT_SKILLS.three],
       backend: [],
     },
     get content() {
       return (
         <div>
           <TypographyP className="font-mono">
-            A real-time, gesture-based neon drawing and 3D interaction platform running entirely in the browser using pure JavaScript hand tracking and Spline.
+            Draw, move, rotate and scale neon strokes with hand gestures, then walk two Three.js scenes, all in the browser. JavaScript, MediaPipe Hands, Three.js.
           </TypographyP>
           <ProjectsLinks live={this.live} repo={this.github} />
           <SlideShow images={[`${BASE_PATH}/nikunj/project-handtracker.png`]} />
@@ -291,41 +315,17 @@ const projects: Project[] = [
     live: "https://facial-emotion-recognition10.netlify.app/",
     github: "https://github.com/kirito1087/facial-emotion-recognition",
     skills: {
-      frontend: [PROJECT_SKILLS.js, PROJECT_SKILLS.tailwind],
-      backend: [PROJECT_SKILLS.python],
-    },
-    get content() {
-      return (
-        <div>
-          <TypographyP className="font-mono">
-            Real-time facial emotion detection entirely in the browser using face-api.js. Built with a zero-backend architecture for immediate web accessibility.
-          </TypographyP>
-          <ProjectsLinks live={this.live} repo={this.github} />
-          <SlideShow images={[`${BASE_PATH}/nikunj/project-fer.png`]} />
-        </div>
-      );
-    },
-  },
-  {
-    id: "signlang",
-    category: "Computer Vision",
-    title: "Sign Language Translator",
-    src: "/assets/projects-screenshots/nikunj/project-signlang.png",
-    screenshots: ["project-signlang.png"],
-    live: "https://github.com/kirito1087/sign_language_translator",
-    github: "https://github.com/kirito1087/sign_language_translator",
-    skills: {
-      frontend: [PROJECT_SKILLS.python],
+      frontend: [PROJECT_SKILLS.js],
       backend: [],
     },
     get content() {
       return (
         <div>
           <TypographyP className="font-mono">
-            Engineered a custom machine learning model integrating MediaPipe for live hand landmarking and ASL to text translation.
+            Seven emotions from a live webcam, classified in the browser with face-api.js. No server, no upload, no install. JavaScript.
           </TypographyP>
           <ProjectsLinks live={this.live} repo={this.github} />
-          <SlideShow images={[`${BASE_PATH}/nikunj/project-signlang.png`]} />
+          <SlideShow images={[`${BASE_PATH}/nikunj/project-fer.png`]} />
         </div>
       );
     },
@@ -339,41 +339,17 @@ const projects: Project[] = [
     live: "https://github.com/kirito1087/videochat-pro",
     github: "https://github.com/kirito1087/videochat-pro",
     skills: {
-      frontend: [PROJECT_SKILLS.react, PROJECT_SKILLS.tailwind],
-      backend: [PROJECT_SKILLS.node, PROJECT_SKILLS.express],
-    },
-    get content() {
-      return (
-        <div>
-          <TypographyP className="font-mono">
-            Built a peer-to-peer video calling app with WebRTC and PeerJS, with screen sharing and no media server.
-          </TypographyP>
-          <ProjectsLinks live={this.live} repo={this.github} />
-          <SlideShow images={[`${BASE_PATH}/nikunj/project-videochat.png`]} />
-        </div>
-      );
-    },
-  },
-  {
-    id: "culturalclub",
-    category: "Frontend",
-    title: "Vedam Cultural Club",
-    src: "/assets/projects-screenshots/nikunj/project-culturalclub.png",
-    screenshots: ["project-culturalclub.png"],
-    live: "https://github.com/kirito1087/vedam-cultural-club",
-    github: "https://github.com/kirito1087/vedam-cultural-club",
-    skills: {
-      frontend: [PROJECT_SKILLS.js, PROJECT_SKILLS.react, PROJECT_SKILLS.tailwind],
+      frontend: [PROJECT_SKILLS.js],
       backend: [],
     },
     get content() {
       return (
         <div>
           <TypographyP className="font-mono">
-            Built a comprehensive full-stack platform for the Vedam Cultural Club, substantially upgrading their digital footprint and event engagement.
+            One-to-one video calls over WebRTC with a room code, plus screen sharing, mute and camera controls. PeerJS handles signalling, so there is no media server. JavaScript.
           </TypographyP>
           <ProjectsLinks live={this.live} repo={this.github} />
-          <SlideShow images={[`${BASE_PATH}/nikunj/project-culturalclub.png`]} />
+          <SlideShow images={[`${BASE_PATH}/nikunj/project-videochat.png`]} />
         </div>
       );
     },
