@@ -1,53 +1,51 @@
 import SectionWrapper from "../ui/section-wrapper";
 import { SectionHeader } from "./section-header";
 import {
-  SiHtml5, SiCss3, SiJavascript, SiReact, SiAngular, SiTailwindcss, 
-  SiPostgresql, SiPython, SiDjango, SiMysql, SiMongodb, 
-  SiGithub, SiNetlify
+  SiHtml5, SiCss3, SiJavascript, SiTypescript, SiReact, SiTailwindcss, SiPython,
+  SiPostgresql, SiMongodb, SiGithub, SiThreedotjs
 } from "react-icons/si";
-import { FaMobileAlt, FaPenNib, FaServer, FaInfinity, FaCode, FaDesktop, FaDatabase, FaTools, FaLaptopCode, FaRobot, FaNodeJs, FaJava } from "react-icons/fa";
+import { FaCode, FaDatabase, FaRobot, FaServer, FaLaptopCode, FaNodeJs, FaDesktop } from "react-icons/fa";
 
 const skillCategories = [
   {
-    title: "Frontend Development",
-    icon: <FaLaptopCode size={24} className="text-black dark:text-white" />,
+    title: "Languages",
+    icon: <FaCode size={24} className="text-black dark:text-white" />,
     skills: [
+      { name: "Python", icon: <SiPython color="#3776AB" size={16} /> },
+      { name: "JavaScript", icon: <SiJavascript color="#F7DF1E" size={16} /> },
+      { name: "TypeScript", icon: <SiTypescript color="#3178C6" size={16} /> },
+      { name: "SQL", icon: <FaDatabase size={16} /> },
       { name: "HTML5", icon: <SiHtml5 color="#E34F26" size={16} /> },
       { name: "CSS3", icon: <SiCss3 color="#1572B6" size={16} /> },
-      { name: "JavaScript (ES6+)", icon: <SiJavascript color="#F7DF1E" size={16} /> },
-      { name: "React.js", icon: <SiReact color="#61DAFB" size={16} /> },
-      { name: "Angular", icon: <SiAngular color="#DD0031" size={16} /> },
-      { name: "Tailwind CSS", icon: <SiTailwindcss color="#06B6D4" size={16} /> },
-      { name: "Responsive Design", icon: <FaMobileAlt size={16} /> },
-      { name: "UI/UX Principles", icon: <FaPenNib size={16} /> },
     ]
   },
   {
-    title: "Backend & Database",
-    icon: <FaDatabase size={24} className="text-black dark:text-white" />,
+    title: "AI & agents",
+    icon: <FaRobot size={24} className="text-black dark:text-white" />,
     skills: [
-      { name: "Node.js", icon: <FaNodeJs color="#339933" size={16} /> },
-      { name: "Python", icon: <SiPython color="#3776AB" size={16} /> },
       { name: "LangGraph", icon: <FaRobot color="#1C3C3C" size={16} /> },
-      { name: "Java", icon: <FaJava color="#5382a1" size={16} /> },
-      { name: "PostgreSQL", icon: <SiPostgresql color="#4169E1" size={16} /> },
-      { name: "Django", icon: <SiDjango color="#092E20" size={16} /> },
-      { name: "REST APIs", icon: <FaServer size={16} /> },
-      { name: "MySQL", icon: <SiMysql color="#4479A1" size={16} /> },
-      { name: "MongoDB", icon: <SiMongodb color="#47A248" size={16} /> },
+      { name: "MCP", icon: <FaServer size={16} /> },
+      { name: "FastAPI", icon: <FaServer size={16} /> },
+      { name: "pytest", icon: <FaCode size={16} /> },
+      { name: "scikit-learn", icon: <FaRobot color="#F7931E" size={16} /> },
+      { name: "MediaPipe", icon: <FaRobot color="#009688" size={16} /> },
+      { name: "OpenCV", icon: <FaCode color="#5C3EE8" size={16} /> },
+      { name: "NumPy", icon: <FaCode color="#013243" size={16} /> },
+      { name: "Gemini API", icon: <FaRobot color="#4285F4" size={16} /> },
     ]
   },
   {
-    title: "Tools & DevOps",
-    icon: <FaTools size={24} className="text-black dark:text-white" />,
+    title: "Web & data",
+    icon: <FaLaptopCode size={24} className="text-black dark:text-white" />,
     skills: [
-      { name: "Git / GitHub", icon: <SiGithub size={16} /> },
-      { name: "Netlify", icon: <SiNetlify color="#00C7B7" size={16} /> },
-      { name: "CI/CD Pipelines", icon: <FaInfinity size={16} /> },
-      { name: "VS Code", icon: <FaCode color="#007ACC" size={16} /> },
-      { name: "Gemini AI API", icon: <FaRobot color="#4285F4" size={16} /> },
-      { name: "Piston API", icon: <FaCode size={16} /> },
-      { name: "Monaco Editor", icon: <FaDesktop size={16} /> },
+      { name: "Node.js / Express", icon: <FaNodeJs color="#339933" size={16} /> },
+      { name: "React / Next.js", icon: <SiReact color="#61DAFB" size={16} /> },
+      { name: "Tailwind CSS", icon: <SiTailwindcss color="#06B6D4" size={16} /> },
+      { name: "PostgreSQL", icon: <SiPostgresql color="#4169E1" size={16} /> },
+      { name: "MongoDB", icon: <SiMongodb color="#47A248" size={16} /> },
+      { name: "Three.js", icon: <SiThreedotjs color="#000000" size={16} /> },
+      { name: "WebRTC", icon: <FaDesktop size={16} /> },
+      { name: "Git / GitHub Actions", icon: <SiGithub size={16} /> },
     ]
   }
 ];
