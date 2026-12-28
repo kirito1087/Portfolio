@@ -1,16 +1,15 @@
 const config = {
-  title: "Nikunj Sachdeva | Full-Stack AI Developer",
+  title: "Nikunj Sachdeva | AI agents and browser apps",
   description: {
-    long: "Explore the portfolio of Nikunj Sachdeva, a CS & AI student building AI agents and full-stack web apps. Projects range from a browser-based Facial Emotion Recognition tool to an HR/IT helpdesk agent built on LangGraph. Let's build something together!",
+    long: "Portfolio of Nikunj Sachdeva, a CS and AI student in Pune who builds AI agents in Python and browser apps in JavaScript. Projects include an HR and IT helpdesk agent on LangGraph, an ASL sign language recogniser, a hand-tracking drawing canvas and a PeerJS video call app.",
     short:
-      "CS & AI student building AI agents and full-stack web apps.",
+      "CS and AI student building AI agents in Python and browser apps in JavaScript.",
   },
   keywords: [
     "Nikunj",
     "portfolio",
-    "full-stack developer",
     "AI student",
-    "AI agent engineer",
+    "Python developer",
     "machine learning",
     "computer vision",
     "interactive websites",
