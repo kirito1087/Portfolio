@@ -4,7 +4,7 @@ import {
   SiHtml5, SiCss3, SiJavascript, SiTypescript, SiReact, SiTailwindcss, SiPython,
   SiPostgresql, SiMongodb, SiGithub, SiThreedotjs
 } from "react-icons/si";
-import { FaCode, FaDatabase, FaRobot, FaServer, FaLaptopCode, FaNodeJs, FaDesktop } from "react-icons/fa";
+import { FaCode, FaDatabase, FaRobot, FaServer, FaLaptopCode, FaNodeJs, FaDesktop, FaJava } from "react-icons/fa";
 
 const skillCategories = [
   {
@@ -12,6 +12,7 @@ const skillCategories = [
     icon: <FaCode size={24} className="text-black dark:text-white" />,
     skills: [
       { name: "Python", icon: <SiPython color="#3776AB" size={16} /> },
+      { name: "Java", icon: <FaJava color="#5382a1" size={16} /> },
       { name: "JavaScript", icon: <SiJavascript color="#F7DF1E" size={16} /> },
       { name: "TypeScript", icon: <SiTypescript color="#3178C6" size={16} /> },
       { name: "SQL", icon: <FaDatabase size={16} /> },
