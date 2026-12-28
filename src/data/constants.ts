@@ -380,10 +380,11 @@ export const EXPERIENCE: Experience[] = [
     title: "CS & AI Student",
     company: "Vedam School of Technology",
     description: [
-      "Coursework in Python, data structures and algorithms, and web development. Semester 2 was plain HTML, CSS and JavaScript; semester 3 moved to Node.js, Express and MongoDB.",
+      "Coursework in Java, Python, data structures and algorithms, and web development. Semester 2 was plain HTML, CSS and JavaScript; semester 3 moved to Node.js, Express and MongoDB.",
       "Machine learning course: NumPy, Pandas, Matplotlib and scikit-learn notebooks, kept in the ML and Numpy-Assignment repos.",
     ],
     skills: [
+      SkillNames.JAVA,
       SkillNames.JS,
       SkillNames.HTML,
       SkillNames.CSS,
