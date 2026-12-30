@@ -82,6 +82,19 @@ export default function ResumePage() {
           </div>
         </section>
 
+        <section className="mb-8 block break-inside-avoid">
+          <h2 className="text-2xl font-bold text-slate-800 uppercase tracking-widest border-b border-slate-300 pb-2 mb-4">Open Source</h2>
+          <p className="text-slate-700 leading-relaxed">
+            Two documentation fixes merged upstream in LangChain&apos;s docs repository (
+            <a href="https://github.com/langchain-ai/docs" target="_blank" rel="noreferrer" className="text-blue-600 hover:underline">langchain-ai/docs</a>
+            ): documenting the <span className="italic">score</span> field on the store search page (
+            <a href="https://github.com/langchain-ai/docs/pull/9211" target="_blank" rel="noreferrer" className="text-blue-600 hover:underline">#9211</a>
+            ) and noting that resuming an interrupted graph needs a durable checkpoint (
+            <a href="https://github.com/langchain-ai/docs/pull/9215" target="_blank" rel="noreferrer" className="text-blue-600 hover:underline">#9215</a>
+            ).
+          </p>
+        </section>
+
         <section className="block break-inside-avoid">
           <h2 className="text-2xl font-bold text-slate-800 uppercase tracking-widest border-b border-slate-300 pb-2 mb-4">Technical Skills</h2>
           <div className="grid grid-cols-1 md:grid-cols-3 gap-6 print:grid-cols-3">
