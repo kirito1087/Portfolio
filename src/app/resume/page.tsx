@@ -85,11 +85,15 @@ export default function ResumePage() {
         <section className="mb-8 block break-inside-avoid">
           <h2 className="text-2xl font-bold text-slate-800 uppercase tracking-widest border-b border-slate-300 pb-2 mb-4">Open Source</h2>
           <p className="text-slate-700 leading-relaxed">
-            Two documentation fixes merged upstream in LangChain&apos;s docs repository (
-            <a href="https://github.com/langchain-ai/docs" target="_blank" rel="noreferrer" className="text-blue-600 hover:underline">langchain-ai/docs</a>
-            ): documenting the <span className="italic">score</span> field on the store search page (
+            One code fix and two documentation fixes merged upstream:{" "}
+            <a href="https://github.com/frankie567/httpx-ws" target="_blank" rel="noreferrer" className="text-blue-600 hover:underline">httpx-ws</a>{" "}
+            now closes its transport when a WebSocket handshake fails or is cancelled, so the client no longer hangs (
+            <a href="https://github.com/frankie567/httpx-ws/pull/178" target="_blank" rel="noreferrer" className="text-blue-600 hover:underline">#178</a>
+            ); in LangChain&apos;s{" "}
+            <a href="https://github.com/langchain-ai/docs" target="_blank" rel="noreferrer" className="text-blue-600 hover:underline">docs repository</a>
+            , the store search page documents its <span className="italic">score</span> field (
             <a href="https://github.com/langchain-ai/docs/pull/9211" target="_blank" rel="noreferrer" className="text-blue-600 hover:underline">#9211</a>
-            ) and noting that resuming an interrupted graph needs a durable checkpoint (
+            ) and the interrupts page notes that resuming an interrupted graph needs a durable checkpoint (
             <a href="https://github.com/langchain-ai/docs/pull/9215" target="_blank" rel="noreferrer" className="text-blue-600 hover:underline">#9215</a>
             ).
           </p>
